@@ -1,4 +1,4 @@
-# Vibol Library
+# Vibol Cool Library
 
 Cool websites, tools and stuff I found.
 

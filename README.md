@@ -43,3 +43,4 @@ Cool websites, tools and stuff I found.
 ## AI Skills
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design): AI skill for drawing diagrams
 - [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar): 99 film styles for Claude Code
+- [Humanizer](https://github.com/blader/humanizer): AI skill that makes AI text sound human

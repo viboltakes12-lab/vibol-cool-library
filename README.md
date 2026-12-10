@@ -10,6 +10,7 @@ Cool websites, tools and stuff I found.
 ## Design
 - [SVG Shapes](https://www.shapes.gallery/): 70+ free SVG shapes to copy
 - [Brand Archive](https://brandarchive.xyz/): logos, colours and fonts from hundreds of brands
+- [Onceposted](https://onceposted.com/): archive of vintage postcards, 1900s to 1960s
 
 ## Tools and Apps
 
@@ -31,9 +32,13 @@ Cool websites, tools and stuff I found.
 
 ### Image
 - [Upscayl](https://upscayl.org/): free AI image upscaler
+- [BNTO](https://bnto.vercel.app/): stack images and videos into one layout in seconds
 
 ### AI Image and Video
 - [Open Higgsfield](https://github.com/wide-trace/open-higgsfield): make AI images and videos (needs API key)
+
+### Motion Capture
+- [FreeMoCap](https://github.com/freemocap/freemocap): free motion capture using regular webcams, no suits or markers
 
 ### Creative Apps
 - [ArtCraft](https://getartcraft.com/apps): 17 free creative apps

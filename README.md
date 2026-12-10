@@ -7,6 +7,10 @@ Cool websites, tools and stuff I found.
 ## Film
 - [Letterboxd](https://letterboxd.com/): log, rate and review films
 
+## Design
+- [SVG Shapes](https://www.shapes.gallery/): 70+ free SVG shapes to copy
+- [Brand Archive](https://brandarchive.xyz/): logos, colours and fonts from hundreds of brands
+
 ## Tools and Apps
 
 ### Download
@@ -18,6 +22,7 @@ Cool websites, tools and stuff I found.
 ### Video Editing
 - [Concat](https://github.com/jub0t/concat): free video editor, AI-controllable
 - [4i Productions Plugins](https://www.4iproductions.com/plugin): some free plugins and assets for After Effects, Premiere and DaVinci
+- [Gyroflow](https://gyroflow.xyz/): free video stabilizer using camera gyro data
 
 ### Audio
 - [Ultimate Vocal Remover (UVR) v5.6](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6): AI tool to split vocals and instruments

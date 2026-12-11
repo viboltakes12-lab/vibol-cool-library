@@ -57,5 +57,9 @@ Cool websites, tools and stuff I found.
 - [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar): 99 film styles for Claude Code
 - [Humanizer](https://github.com/blader/humanizer): AI skill that makes AI text sound human
 
+## Fun
+- [Slow Roads](https://slowroads.io/): chill endless driving game in your browser
+- [LinkedIn](https://www.linkedin.com/): somewhere to LARP
+
 ## Find More
 - [r/prettyusefulwebsites](https://www.reddit.com/r/prettyusefulwebsites/): subreddit sharing useful websites

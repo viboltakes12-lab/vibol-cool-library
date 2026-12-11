@@ -4,9 +4,6 @@ Cool websites, tools and stuff I found.
 
 ---
 
-## Film
-- [Letterboxd](https://letterboxd.com/): log, rate and review films
-
 ## Design
 - [SVG Shapes](https://www.shapes.gallery/): 70+ free SVG shapes to copy
 - [Brand Archive](https://brandarchive.xyz/): logos, colours and fonts from hundreds of brands
@@ -51,6 +48,9 @@ Cool websites, tools and stuff I found.
 
 ### PDF
 - [Stirling PDF](https://github.com/Stirling-Tools/stirling-pdf): all-in-one free PDF toolkit
+
+## Film
+- [Letterboxd](https://letterboxd.com/): log, rate and review films
 
 ## AI Skills
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design): AI skill for drawing diagrams

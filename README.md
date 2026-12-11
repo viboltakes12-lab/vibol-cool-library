@@ -11,6 +11,7 @@ Cool websites, tools and stuff I found.
 - [SVG Shapes](https://www.shapes.gallery/): 70+ free SVG shapes to copy
 - [Brand Archive](https://brandarchive.xyz/): logos, colours and fonts from hundreds of brands
 - [Onceposted](https://onceposted.com/): archive of vintage postcards, 1900s to 1960s
+- [Visual Codes](https://visualcodes.aleksandra.design): artsy QR codes, make your own for free
 
 ## Tools and Apps
 
@@ -46,6 +47,7 @@ Cool websites, tools and stuff I found.
 
 ### Finance
 - [Actual Budget](https://github.com/actualbudget/actual): free private budgeting app
+- [13F.finance](https://13f.finance/): free tracker of what big investment funds buy and sell
 
 ### PDF
 - [Stirling PDF](https://github.com/Stirling-Tools/stirling-pdf): all-in-one free PDF toolkit

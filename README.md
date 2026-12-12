@@ -57,7 +57,8 @@ Cool websites, tools and stuff I found.
 
 ## Film
 - [Letterboxd](https://letterboxd.com/): log, rate and review films
-- [Rad Film Lab](https://radfilmlab.replit.app): Film Lab web app
+- [Rad Film Lab](https://radfilmlab.replit.app): film filter lab
+- [Camera Mark Visualizer](https://cameramarkvisualizer.com/): plan camera positions and shots on a floor plan, with storyboards and a shot list
 
 ## AI Skills
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design): AI skill for drawing diagrams

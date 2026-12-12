@@ -49,8 +49,15 @@ Cool websites, tools and stuff I found.
 ### PDF
 - [Stirling PDF](https://github.com/Stirling-Tools/stirling-pdf): all-in-one free PDF toolkit
 
+### Everyday
+- [RulerMeasure](https://www.rulermeasure.com/): real-size ruler on your screen (cm or inches)
+
+## Learning
+- [Class Central](https://www.classcentral.com/): find free online courses from top universities
+
 ## Film
 - [Letterboxd](https://letterboxd.com/): log, rate and review films
+- [Rad Film Lab](https://radfilmlab.replit.app): Film Lab web app
 
 ## AI Skills
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design): AI skill for drawing diagrams
@@ -59,7 +66,9 @@ Cool websites, tools and stuff I found.
 
 ## Fun
 - [Slow Roads](https://slowroads.io/): chill endless driving game in your browser
+- [My Game Closet](https://mygamecloset.com/): free card, board and party games to play with bots or friends on one phone
 - [LinkedIn](https://www.linkedin.com/): somewhere to LARP
+- [My00sTV](https://00s.myretrotvs.com/): retro TV that plays 2000s shows, ads and music videos
 
 ## Find More
 - [r/prettyusefulwebsites](https://www.reddit.com/r/prettyusefulwebsites/): subreddit sharing useful websites
